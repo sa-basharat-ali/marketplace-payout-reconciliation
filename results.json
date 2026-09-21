@@ -1,0 +1,56 @@
+{
+  "gmv": 6191767.58,
+  "orders": 122810,
+  "truth": {
+    "fee_on_tax": {
+      "n": 7642,
+      "usd": 2034.55999999997
+    },
+    "uncaptured_charge": {
+      "n": 60,
+      "usd": 2613.5800000000004
+    },
+    "refund_not_clawed": {
+      "n": 150,
+      "usd": 5710.209999999997
+    },
+    "dup_payout": {
+      "n": 25,
+      "usd": 2212.25
+    },
+    "missing_payout": {
+      "n": 25,
+      "usd": 2164.4
+    }
+  },
+  "daily_flags": 90,
+  "daily_flags_clean": 31,
+  "fee_on_tax_sellers": 642,
+  "payout_policies": [
+    {
+      "policy": "everyone at T+2",
+      "loss": 25441.11,
+      "good_cash_held_musd_days": 10.05323352
+    },
+    {
+      "policy": "everyone at T+7",
+      "loss": 21826.51,
+      "good_cash_held_musd_days": 35.18631732
+    },
+    {
+      "policy": "everyone at T+14",
+      "loss": 15833.179999999998,
+      "good_cash_held_musd_days": 70.37263464
+    },
+    {
+      "policy": "riskiest 5% at T+30, rest T+2",
+      "loss": 13435.53,
+      "good_cash_held_musd_days": 15.82523276
+    },
+    {
+      "policy": "riskiest 10% at T+30, rest T+2",
+      "loss": 7604.2300000000005,
+      "good_cash_held_musd_days": 22.40892148
+    }
+  ]
+}
